@@ -2,19 +2,19 @@ Historias de Usuario:
 
 1. Gestión de Productos
 
-Como encargado de la zapatería,
+a- Como encargado de la zapatería,
 
 Quiero poder registrar nuevos productos en el sistema,
 
 Para mantener un catálogo actualizado de los zapatos disponibles para la venta.
 
-Como encargado de la zapatería,
+b- Como encargado de la zapatería,
 
 Quiero poder consultar y listar los productos disponibles,
 
 Para saber qué productos están en inventario y gestionar las ventas adecuadamente.
 
-Como encargado de la zapatería,
+c- Como encargado de la zapatería,
 
 Quiero poder modificar los detalles de un producto existente,
 
